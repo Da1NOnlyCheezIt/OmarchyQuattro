@@ -1,7 +1,7 @@
 {
   "bar": {
     "background": "glassy",
-    "id": "io.github.da1nonlycheezit.config-lock",
+    "id": "io.github.da1nonlycheezit.worlock",
     "layout": {
       "center": [
         {
@@ -14,9 +14,6 @@
       "centerBegin": [
         {
           "id": "omarchy.indicators"
-        },
-        {
-          "id": "io.github.da1nonlycheezit.config-lock"
         }
       ],
       "centerEnd": [
