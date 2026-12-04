@@ -7,3 +7,4 @@ git remote add origin https://github.com/Da1NOnlyCheezIt/OmarchyQuattro.git
 git fetch origin main
 git checkout -B main origin/main
 ```
+# worReel
