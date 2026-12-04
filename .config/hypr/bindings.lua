@@ -5,6 +5,8 @@ hl.bind("SUPER + N", hl.dsp.exec_cmd("omarchy-launch-or-focus omacalc"), { descr
 -- Unbinds of default binds
 hl.unbind("CTRL + ALT + DELETE")
 hl.unbind("F9")
+hl.unbind("CTRL + ALT + TAB")
+hl.unbind("CTRL + ALT + SHIFT + TAB")
 hl.unbind("SUPER + ALT + F")
 hl.unbind("SUPER + ALT + L")
 hl.unbind("SUPER + ALT + O")

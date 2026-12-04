@@ -14,9 +14,9 @@ hl.config({
 -- https://wiki.hypr.land/Configuring/Basics/Variables/#decoration
 hl.config({
 	decoration = {
-		active_opacity = 1.1,
-		inactive_opacity = 0.9,
-		fullscreen_opacity = 1.1,
+		active_opacity = 1,
+		inactive_opacity = 0.8,
+		fullscreen_opacity = 1,
 		blur = {
 			enabled = false,
 		},

@@ -25,6 +25,9 @@
         },
         {
           "id": "omarchy.system-update"
+        },
+        {
+          "id": "io.github.da1nonlycheezit.worReel"
         }
       ],
       "left": [
@@ -52,6 +55,9 @@
           "id": "omarchy.network"
         },
         {
+          "id": "omarchy.mv7plus"
+        },
+        {
           "id": "omarchy.audio"
         },
         {
@@ -71,7 +77,8 @@
   "dock": {
     "pinned": [
       "com.microsoft.VSCode"
-    ]
+    ],
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 1800,
