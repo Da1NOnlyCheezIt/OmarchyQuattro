@@ -11,6 +11,12 @@ hl.config({
   },
 })
 
+hl.config({
+	render = {
+		direct_scanout = 0
+	}
+})
+
 -- https://wiki.hypr.land/Configuring/Basics/Variables/#decoration
 hl.config({
 	decoration = {
