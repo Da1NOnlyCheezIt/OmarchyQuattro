@@ -1,7 +1,7 @@
 {
     "name": "Untitled",
     "DesktopAudioDevice1": {
-        "prev_ver": 553648129,
+        "prev_ver": 553648131,
         "name": "Desktop Audio",
         "uuid": "d7db5794-8903-48e8-82bf-073dce0847e5",
         "id": "pulse_output_capture",
@@ -35,7 +35,7 @@
         "private_settings": {},
         "filters": [
             {
-                "prev_ver": 553648129,
+                "prev_ver": 553648131,
                 "name": "Limiter",
                 "uuid": "1c975947-974f-4bd9-94a1-ddcef54dc0bd",
                 "id": "limiter_filter",
@@ -64,7 +64,7 @@
         ]
     },
     "AuxAudioDevice1": {
-        "prev_ver": 553648129,
+        "prev_ver": 553648131,
         "name": "Mic/Aux",
         "uuid": "c79262d1-33a0-4acf-9ef2-19042866b698",
         "id": "pulse_input_capture",
@@ -72,7 +72,7 @@
         "settings": {
             "device_id": "VAIO Desktop Mic - Spotify"
         },
-        "mixers": 229,
+        "mixers": 209,
         "sync": 0,
         "flags": 0,
         "volume": 1.0,
@@ -98,7 +98,7 @@
         "private_settings": {},
         "filters": [
             {
-                "prev_ver": 553648129,
+                "prev_ver": 553648131,
                 "name": "Noise Gate",
                 "uuid": "31a3c1dc-f362-4300-8560-71295d941b26",
                 "id": "noise_gate_filter",
@@ -126,7 +126,7 @@
                 "private_settings": {}
             },
             {
-                "prev_ver": 553648129,
+                "prev_ver": 553648131,
                 "name": "Compressor",
                 "uuid": "8912bb6f-b980-4105-bbe9-de859217a0d2",
                 "id": "compressor_filter",
@@ -151,7 +151,7 @@
                 "private_settings": {}
             },
             {
-                "prev_ver": 553648129,
+                "prev_ver": 553648131,
                 "name": "Limiter",
                 "uuid": "901aa5b3-1541-4b0b-b090-c02f2f924dcb",
                 "id": "limiter_filter",
@@ -181,7 +181,7 @@
     },
     "sources": [
         {
-            "prev_ver": 553648129,
+            "prev_ver": 553648131,
             "name": "Screen Capture (PipeWire)",
             "uuid": "53870a0c-663d-4cca-9559-42f453c1a742",
             "id": "pipewire-screen-capture-source",
@@ -208,13 +208,13 @@
             "private_settings": {}
         },
         {
-            "prev_ver": 553648129,
+            "prev_ver": 553648131,
             "name": "Discord",
             "uuid": "49178658-2226-4c70-a8d3-251c5c18c534",
             "id": "pulse_output_capture",
             "versioned_id": "pulse_output_capture",
             "settings": {},
-            "mixers": 255,
+            "mixers": 197,
             "sync": 0,
             "flags": 0,
             "volume": 1.0,
@@ -240,7 +240,7 @@
             "private_settings": {}
         },
         {
-            "prev_ver": 553648129,
+            "prev_ver": 553648131,
             "name": "Games",
             "uuid": "b8963795-3d37-47ff-9883-6b65b94b7935",
             "id": "pulse_output_capture",
@@ -248,7 +248,7 @@
             "settings": {
                 "device_id": "VAIO Game Sound.monitor"
             },
-            "mixers": 255,
+            "mixers": 201,
             "sync": 0,
             "flags": 0,
             "volume": 1.0,
@@ -274,7 +274,7 @@
             "private_settings": {}
         },
         {
-            "prev_ver": 553648129,
+            "prev_ver": 553648131,
             "name": "Scene",
             "uuid": "b5bca49f-7ba6-436f-8825-c53ea5bf9a85",
             "id": "scene",
@@ -630,7 +630,7 @@
     "saved_projectors": [],
     "preview_locked": false,
     "scaling_enabled": false,
-    "scaling_level": -22,
+    "scaling_level": -16,
     "scaling_off_x": 0.0,
     "scaling_off_y": 0.0,
     "modules": {

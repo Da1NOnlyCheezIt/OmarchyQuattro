@@ -6,10 +6,8 @@
 hl.env({ "XDG_SESSION_TYPE", "wayland" })
 hl.env({ "ELECTRON_OZONE_PLATFORM_HINT", "wayland" })
 hl.env({ "GDK_BACKEND", "wayland,x11" })
-
--- Put xcb/x11 first so SteamVR overlays and games don't stall on Wayland
-hl.env({ "QT_QPA_PLATFORM", "xcb;wayland" })
-hl.env({ "SDL_VIDEODRIVER", "x11,wayland" })
+hl.env({ "QT_QPA_PLATFORM", "wayland;xcb" })
+hl.env({ "SDL_VIDEODRIVER", "wayland,x11" })
 
 -- =====================================================================
 -- 2. NVIDIA HARDWARE ACCELERATION

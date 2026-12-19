@@ -7,13 +7,13 @@ hl.config({
 	gaps_in = 3,
 	gaps_out = 3,
 	border_size = 3,
-	allow_tearing = true,
+	allow_tearing = false,
   },
 })
 
 hl.config({
 	render = {
-		direct_scanout = 0
+		direct_scanout = 2
 	}
 })
 
@@ -55,6 +55,6 @@ hl.config({
 -- https://wiki.hypr.land/configuring/core/config-options/#cursor
 hl.config({
 	cursor = {
-		no_hardware_cursors = 1,
+		no_hardware_cursors = 0,
 	},
 })
