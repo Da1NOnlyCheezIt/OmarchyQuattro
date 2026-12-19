@@ -1,7 +1,7 @@
-~/.var/app/com.obsproject.Studio/config/obs-studio/logs
-~/.var/app/com.obsproject.Studio/config/obs-studio/basic/profiles/Untitled/basic.ini.var/app/com.obsproject.Studio/config/obs-studio/basic/profiles/*/service.json
-~/Work
-~/Projects
-~/.config/omarchy/plugins
-~/.agents
-~/.var/app/com.obsproject.Studio/config/obs-studio/profiler_data
+.var/app/com.obsproject.Studio/config/obs-studio/logs
+.var/app/com.obsproject.Studio/config/obs-studio/basic/profiles/Untitled/basic.ini.var/app/com.obsproject.Studio/config/obs-studio/basic/profiles/*/service.json
+Work
+Projects
+.config/omarchy/plugins
+.agents
+.var/app/com.obsproject.Studio/config/obs-studio/profiler_data
