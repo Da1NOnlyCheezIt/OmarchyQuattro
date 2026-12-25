@@ -69,7 +69,7 @@ hl.bind("SUPER + 1", hl.dsp.focus({ workspace = "11" }), { description = "WS 1" 
 hl.bind("SUPER + SHIFT + 1", hl.dsp.window.move({ workspace = "11" }), { description = "Move Active Window To WS 11" })
 
 -- Super+2 … 0 → the HDMI-A-1 block (usually 2-10)
-for i = 2,9 do
+for i = 1,9 do
   k = i % 10
   hl.bind("SUPER + " .. k, hl.dsp.focus({ workspace = i }), { description = "WS " .. i })
   hl.bind("SUPER + SHIFT + " .. k, hl.dsp.window.move({ workspace = i }), { description = "Move Active Window To WS " .. i })
